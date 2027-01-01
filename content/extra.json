@@ -1,0 +1,985 @@
+{
+ "wordle": [
+  "ABEND",
+  "ADLER",
+  "AMPEL",
+  "ANGST",
+  "ANKER",
+  "APFEL",
+  "ARENA",
+  "ATLAS",
+  "BAUCH",
+  "BAUER",
+  "BEERE",
+  "BESEN",
+  "BIENE",
+  "BIRNE",
+  "BLATT",
+  "BLICK",
+  "BLITZ",
+  "BLUME",
+  "BLUSE",
+  "BODEN",
+  "BOHNE",
+  "BRAUT",
+  "BREIT",
+  "BRIEF",
+  "BRUST",
+  "BUCHT",
+  "BÜHNE",
+  "CREME",
+  "DACHS",
+  "DAMPF",
+  "DATUM",
+  "DAUER",
+  "DECKE",
+  "DEGEN",
+  "DICHT",
+  "DRAHT",
+  "DRUCK",
+  "DUNST",
+  "DURST",
+  "EBENE",
+  "EIMER",
+  "ENGEL",
+  "ENKEL",
+  "ERBSE",
+  "ERNTE",
+  "ESSEN",
+  "ESSIG",
+  "FABEL",
+  "FADEN",
+  "FAHNE",
+  "FALTE",
+  "FARBE",
+  "FASAN",
+  "FAUST",
+  "FEDER",
+  "FEIER",
+  "FEIND",
+  "FELGE",
+  "FERSE",
+  "FEUER",
+  "FIGUR",
+  "FIRMA",
+  "FISCH",
+  "FLUSS",
+  "FOLGE",
+  "FORST",
+  "FRAGE",
+  "FRECH",
+  "FREMD",
+  "FROST",
+  "FUCHS",
+  "FUNKE",
+  "GABEL",
+  "GASSE",
+  "GEBEN",
+  "GEGEN",
+  "GEHEN",
+  "GEIGE",
+  "GEIST",
+  "GENAU",
+  "GERNE",
+  "GLANZ",
+  "GLATT",
+  "GLEIS",
+  "GNADE",
+  "GRIFF",
+  "GROLL",
+  "GRUND",
+  "GURKE",
+  "HAFEN",
+  "HAFER",
+  "HAKEN",
+  "HALLE",
+  "HARFE",
+  "HASEN",
+  "HAUBE",
+  "HEBEL",
+  "HECKE",
+  "HEIDE",
+  "HENNE",
+  "HERDE",
+  "HILFE",
+  "HIRSE",
+  "HITZE",
+  "HOBEL",
+  "HONIG",
+  "HOSEN",
+  "HOTEL",
+  "HUMOR",
+  "HÜFTE",
+  "HÜTTE",
+  "IMMER",
+  "INSEL",
+  "JACKE",
+  "JAGEN",
+  "JUBEL",
+  "JUNGE",
+  "KABEL",
+  "KAKAO",
+  "KAMEL",
+  "KAMIN",
+  "KAMPF",
+  "KANNE",
+  "KANTE",
+  "KAPPE",
+  "KARTE",
+  "KASSE",
+  "KATZE",
+  "KAUEN",
+  "KEHLE",
+  "KEKSE",
+  "KERZE",
+  "KETTE",
+  "KIEME",
+  "KISTE",
+  "KLAGE",
+  "KLANG",
+  "KLEID",
+  "KLEIN",
+  "KNABE",
+  "KNOPF",
+  "KOHLE",
+  "KOMET",
+  "KRAFT",
+  "KRANK",
+  "KRANZ",
+  "KRAUT",
+  "KREIS",
+  "KREUZ",
+  "KRIEG",
+  "KRONE",
+  "KUGEL",
+  "KUNDE",
+  "KUNST",
+  "KURVE",
+  "KÜCHE",
+  "KÜSTE",
+  "LADEN",
+  "LAGER",
+  "LAMPE",
+  "LANZE",
+  "LASER",
+  "LATTE",
+  "LAUBE",
+  "LAUCH",
+  "LAUNE",
+  "LEBEN",
+  "LEBER",
+  "LEDER",
+  "LEHRE",
+  "LEIER",
+  "LEISE",
+  "LEUTE",
+  "LICHT",
+  "LIEBE",
+  "LIEGE",
+  "LILIE",
+  "LINIE",
+  "LINSE",
+  "LIPPE",
+  "LISTE",
+  "LITER",
+  "LUCHS",
+  "LUNGE",
+  "MACHT",
+  "MAGEN",
+  "MAPPE",
+  "MARKE",
+  "MARKT",
+  "MASKE",
+  "MAUER",
+  "MEILE",
+  "MENGE",
+  "MESSE",
+  "METER",
+  "MIETE",
+  "MILCH",
+  "MINZE",
+  "MITTE",
+  "MOTOR",
+  "MUMIE",
+  "MUSIK",
+  "MUTIG",
+  "MÖBEL",
+  "MÜCKE",
+  "MÜHLE",
+  "MÜNZE",
+  "NABEL",
+  "NACHT",
+  "NADEL",
+  "NAGEL",
+  "NARBE",
+  "NATUR",
+  "NEBEL",
+  "NEFFE",
+  "NELKE",
+  "NERVE",
+  "NICHT",
+  "NIERE",
+  "NOTIZ",
+  "NUDEL",
+  "OFFEN",
+  "OLIVE",
+  "ONKEL",
+  "OPFER",
+  "ORDEN",
+  "ORGAN",
+  "ORKAN",
+  "OZEAN",
+  "PAKET",
+  "PALME",
+  "PANNE",
+  "PAPPE",
+  "PARTY",
+  "PAUKE",
+  "PAUSE",
+  "PEDAL",
+  "PERLE",
+  "PFAHL",
+  "PFAND",
+  "PFEIL",
+  "PFERD",
+  "PFLUG",
+  "PFOTE",
+  "PILLE",
+  "PILOT",
+  "PINIE",
+  "PIZZA",
+  "PLATZ",
+  "POLKA",
+  "PREIS",
+  "PROBE",
+  "PUDEL",
+  "PUMPE",
+  "PUNKT",
+  "PUPPE",
+  "QUARK",
+  "RABEN",
+  "RADIO",
+  "RAMPE",
+  "RASEN",
+  "RATTE",
+  "RAUCH",
+  "RAUPE",
+  "REBEN",
+  "REGAL",
+  "REGEL",
+  "REGEN",
+  "REICH",
+  "REIHE",
+  "REISE",
+  "RENTE",
+  "RIESE",
+  "RINDE",
+  "RIPPE",
+  "ROBBE",
+  "ROMAN",
+  "ROSEN",
+  "RUDER",
+  "RUFEN",
+  "RUINE",
+  "RUNDE",
+  "SACHE",
+  "SAGEN",
+  "SAHNE",
+  "SAITE",
+  "SALAT",
+  "SALBE",
+  "SALON",
+  "SAMEN",
+  "SAUNA",
+  "SCHAF",
+  "SCHAL",
+  "SCHUH",
+  "SEELE",
+  "SEGEL",
+  "SEHNE",
+  "SEIFE",
+  "SEITE",
+  "SENAT",
+  "SESAM",
+  "SICHT",
+  "SIEGE",
+  "SILBE",
+  "SOCKE",
+  "SOHLE",
+  "SONNE",
+  "SORGE",
+  "SPIEL",
+  "SPORT",
+  "SPOTT",
+  "STAAT",
+  "STADT",
+  "STAHL",
+  "STALL",
+  "STAMM",
+  "STAND",
+  "STARK",
+  "STAUB",
+  "STEIN",
+  "STERN",
+  "STIFT",
+  "STIRN",
+  "STOCK",
+  "STOFF",
+  "STOLZ",
+  "STROH",
+  "STUBE",
+  "STUFE",
+  "STUHL",
+  "STUMM",
+  "STURM",
+  "SUCHE",
+  "SUMPF",
+  "SUPPE",
+  "TAFEL",
+  "TANNE",
+  "TANTE",
+  "TASSE",
+  "TASTE",
+  "TAUBE",
+  "TEICH",
+  "TEUER",
+  "TIEFE",
+  "TIGER",
+  "TINTE",
+  "TISCH",
+  "TITEL",
+  "TOAST",
+  "TORTE",
+  "TRAUM",
+  "TREFF",
+  "TREUE",
+  "TRIEB",
+  "TRITT",
+  "TROST",
+  "TRUHE",
+  "TULPE",
+  "TURBO",
+  "UNTEN",
+  "VATER",
+  "VIDEO",
+  "VILLA",
+  "VIRUS",
+  "VOGEL",
+  "WAAGE",
+  "WACHS",
+  "WAFFE",
+  "WAGEN",
+  "WANGE",
+  "WANNE",
+  "WAREN",
+  "WATTE",
+  "WEIDE",
+  "WEILE",
+  "WELLE",
+  "WERFT",
+  "WESPE",
+  "WESTE",
+  "WETTE",
+  "WIEGE",
+  "WIESE",
+  "WINDE",
+  "WITWE",
+  "WOCHE",
+  "WOLKE",
+  "WOLLE",
+  "WUNDE",
+  "WURST",
+  "WÄRME",
+  "WÜSTE",
+  "ZANGE",
+  "ZEBRA",
+  "ZECKE",
+  "ZEHEN",
+  "ZEILE",
+  "ZELLE",
+  "ZIEGE",
+  "ZITAT",
+  "ZUNGE",
+  "ZWANG",
+  "ZWECK",
+  "ZWEIG",
+  "ZWERG"
+ ],
+ "nouns": [
+  {
+   "de": "Zahn",
+   "article": "der",
+   "en": "tooth"
+  },
+  {
+   "de": "Mund",
+   "article": "der",
+   "en": "mouth"
+  },
+  {
+   "de": "Kopf",
+   "article": "der",
+   "en": "head"
+  },
+  {
+   "de": "Arm",
+   "article": "der",
+   "en": "arm"
+  },
+  {
+   "de": "Fuß",
+   "article": "der",
+   "en": "foot"
+  },
+  {
+   "de": "Bauch",
+   "article": "der",
+   "en": "belly"
+  },
+  {
+   "de": "Rücken",
+   "article": "der",
+   "en": "back"
+  },
+  {
+   "de": "Finger",
+   "article": "der",
+   "en": "finger"
+  },
+  {
+   "de": "Hals",
+   "article": "der",
+   "en": "neck; throat"
+  },
+  {
+   "de": "Arzt",
+   "article": "der",
+   "en": "doctor"
+  },
+  {
+   "de": "Patient",
+   "article": "der",
+   "en": "patient"
+  },
+  {
+   "de": "Stuhl",
+   "article": "der",
+   "en": "chair"
+  },
+  {
+   "de": "Tisch",
+   "article": "der",
+   "en": "table"
+  },
+  {
+   "de": "Schlüssel",
+   "article": "der",
+   "en": "key"
+  },
+  {
+   "de": "Name",
+   "article": "der",
+   "en": "name"
+  },
+  {
+   "de": "Tag",
+   "article": "der",
+   "en": "day"
+  },
+  {
+   "de": "Morgen",
+   "article": "der",
+   "en": "morning"
+  },
+  {
+   "de": "Abend",
+   "article": "der",
+   "en": "evening"
+  },
+  {
+   "de": "Monat",
+   "article": "der",
+   "en": "month"
+  },
+  {
+   "de": "Kaffee",
+   "article": "der",
+   "en": "coffee"
+  },
+  {
+   "de": "Tee",
+   "article": "der",
+   "en": "tea"
+  },
+  {
+   "de": "Saft",
+   "article": "der",
+   "en": "juice"
+  },
+  {
+   "de": "Kuchen",
+   "article": "der",
+   "en": "cake"
+  },
+  {
+   "de": "Zucker",
+   "article": "der",
+   "en": "sugar"
+  },
+  {
+   "de": "Apfel",
+   "article": "der",
+   "en": "apple"
+  },
+  {
+   "de": "Käse",
+   "article": "der",
+   "en": "cheese"
+  },
+  {
+   "de": "Reis",
+   "article": "der",
+   "en": "rice"
+  },
+  {
+   "de": "Fisch",
+   "article": "der",
+   "en": "fish"
+  },
+  {
+   "de": "Salat",
+   "article": "der",
+   "en": "salad"
+  },
+  {
+   "de": "Bus",
+   "article": "der",
+   "en": "bus"
+  },
+  {
+   "de": "Zug",
+   "article": "der",
+   "en": "train"
+  },
+  {
+   "de": "Bahnhof",
+   "article": "der",
+   "en": "train station"
+  },
+  {
+   "de": "Garten",
+   "article": "der",
+   "en": "garden"
+  },
+  {
+   "de": "Hund",
+   "article": "der",
+   "en": "dog"
+  },
+  {
+   "de": "Vater",
+   "article": "der",
+   "en": "father"
+  },
+  {
+   "de": "Bruder",
+   "article": "der",
+   "en": "brother"
+  },
+  {
+   "de": "Sohn",
+   "article": "der",
+   "en": "son"
+  },
+  {
+   "de": "Freund",
+   "article": "der",
+   "en": "friend"
+  },
+  {
+   "de": "Beruf",
+   "article": "der",
+   "en": "job"
+  },
+  {
+   "de": "Bohrer",
+   "article": "der",
+   "en": "drill"
+  },
+  {
+   "de": "Spiegel",
+   "article": "der",
+   "en": "mirror"
+  },
+  {
+   "de": "Termin",
+   "article": "der",
+   "en": "appointment"
+  },
+  {
+   "de": "Nase",
+   "article": "die",
+   "en": "nose"
+  },
+  {
+   "de": "Hand",
+   "article": "die",
+   "en": "hand"
+  },
+  {
+   "de": "Zunge",
+   "article": "die",
+   "en": "tongue"
+  },
+  {
+   "de": "Lippe",
+   "article": "die",
+   "en": "lip"
+  },
+  {
+   "de": "Klinik",
+   "article": "die",
+   "en": "clinic"
+  },
+  {
+   "de": "Praxis",
+   "article": "die",
+   "en": "practice (surgery)"
+  },
+  {
+   "de": "Spritze",
+   "article": "die",
+   "en": "injection"
+  },
+  {
+   "de": "Tablette",
+   "article": "die",
+   "en": "tablet"
+  },
+  {
+   "de": "Apotheke",
+   "article": "die",
+   "en": "pharmacy"
+  },
+  {
+   "de": "Füllung",
+   "article": "die",
+   "en": "filling"
+  },
+  {
+   "de": "Krone",
+   "article": "die",
+   "en": "crown"
+  },
+  {
+   "de": "Wurzel",
+   "article": "die",
+   "en": "root"
+  },
+  {
+   "de": "Brücke",
+   "article": "die",
+   "en": "bridge"
+  },
+  {
+   "de": "Frau",
+   "article": "die",
+   "en": "woman"
+  },
+  {
+   "de": "Mutter",
+   "article": "die",
+   "en": "mother"
+  },
+  {
+   "de": "Schwester",
+   "article": "die",
+   "en": "sister"
+  },
+  {
+   "de": "Tochter",
+   "article": "die",
+   "en": "daughter"
+  },
+  {
+   "de": "Familie",
+   "article": "die",
+   "en": "family"
+  },
+  {
+   "de": "Stadt",
+   "article": "die",
+   "en": "city"
+  },
+  {
+   "de": "Straße",
+   "article": "die",
+   "en": "street"
+  },
+  {
+   "de": "Wohnung",
+   "article": "die",
+   "en": "flat"
+  },
+  {
+   "de": "Küche",
+   "article": "die",
+   "en": "kitchen"
+  },
+  {
+   "de": "Tür",
+   "article": "die",
+   "en": "door"
+  },
+  {
+   "de": "Lampe",
+   "article": "die",
+   "en": "lamp"
+  },
+  {
+   "de": "Uhr",
+   "article": "die",
+   "en": "clock"
+  },
+  {
+   "de": "Woche",
+   "article": "die",
+   "en": "week"
+  },
+  {
+   "de": "Nacht",
+   "article": "die",
+   "en": "night"
+  },
+  {
+   "de": "Suppe",
+   "article": "die",
+   "en": "soup"
+  },
+  {
+   "de": "Milch",
+   "article": "die",
+   "en": "milk"
+  },
+  {
+   "de": "Banane",
+   "article": "die",
+   "en": "banana"
+  },
+  {
+   "de": "Tomate",
+   "article": "die",
+   "en": "tomato"
+  },
+  {
+   "de": "Rechnung",
+   "article": "die",
+   "en": "bill"
+  },
+  {
+   "de": "Tasche",
+   "article": "die",
+   "en": "bag"
+  },
+  {
+   "de": "Karte",
+   "article": "die",
+   "en": "card"
+  },
+  {
+   "de": "Frage",
+   "article": "die",
+   "en": "question"
+  },
+  {
+   "de": "Antwort",
+   "article": "die",
+   "en": "answer"
+  },
+  {
+   "de": "Arbeit",
+   "article": "die",
+   "en": "work"
+  },
+  {
+   "de": "Universität",
+   "article": "die",
+   "en": "university"
+  },
+  {
+   "de": "Schule",
+   "article": "die",
+   "en": "school"
+  },
+  {
+   "de": "Sprache",
+   "article": "die",
+   "en": "language"
+  },
+  {
+   "de": "Nummer",
+   "article": "die",
+   "en": "number"
+  },
+  {
+   "de": "Auge",
+   "article": "das",
+   "en": "eye"
+  },
+  {
+   "de": "Ohr",
+   "article": "das",
+   "en": "ear"
+  },
+  {
+   "de": "Bein",
+   "article": "das",
+   "en": "leg"
+  },
+  {
+   "de": "Knie",
+   "article": "das",
+   "en": "knee"
+  },
+  {
+   "de": "Herz",
+   "article": "das",
+   "en": "heart"
+  },
+  {
+   "de": "Blut",
+   "article": "das",
+   "en": "blood"
+  },
+  {
+   "de": "Kind",
+   "article": "das",
+   "en": "child"
+  },
+  {
+   "de": "Haus",
+   "article": "das",
+   "en": "house"
+  },
+  {
+   "de": "Zimmer",
+   "article": "das",
+   "en": "room"
+  },
+  {
+   "de": "Bett",
+   "article": "das",
+   "en": "bed"
+  },
+  {
+   "de": "Fenster",
+   "article": "das",
+   "en": "window"
+  },
+  {
+   "de": "Buch",
+   "article": "das",
+   "en": "book"
+  },
+  {
+   "de": "Brot",
+   "article": "das",
+   "en": "bread"
+  },
+  {
+   "de": "Wasser",
+   "article": "das",
+   "en": "water"
+  },
+  {
+   "de": "Ei",
+   "article": "das",
+   "en": "egg"
+  },
+  {
+   "de": "Fleisch",
+   "article": "das",
+   "en": "meat"
+  },
+  {
+   "de": "Obst",
+   "article": "das",
+   "en": "fruit"
+  },
+  {
+   "de": "Gemüse",
+   "article": "das",
+   "en": "vegetables"
+  },
+  {
+   "de": "Auto",
+   "article": "das",
+   "en": "car"
+  },
+  {
+   "de": "Fahrrad",
+   "article": "das",
+   "en": "bicycle"
+  },
+  {
+   "de": "Telefon",
+   "article": "das",
+   "en": "telephone"
+  },
+  {
+   "de": "Handy",
+   "article": "das",
+   "en": "mobile phone"
+  },
+  {
+   "de": "Jahr",
+   "article": "das",
+   "en": "year"
+  },
+  {
+   "de": "Land",
+   "article": "das",
+   "en": "country"
+  },
+  {
+   "de": "Frühstück",
+   "article": "das",
+   "en": "breakfast"
+  },
+  {
+   "de": "Essen",
+   "article": "das",
+   "en": "food"
+  },
+  {
+   "de": "Geld",
+   "article": "das",
+   "en": "money"
+  },
+  {
+   "de": "Krankenhaus",
+   "article": "das",
+   "en": "hospital"
+  },
+  {
+   "de": "Fieber",
+   "article": "das",
+   "en": "fever"
+  },
+  {
+   "de": "Zahnfleisch",
+   "article": "das",
+   "en": "gums"
+  },
+  {
+   "de": "Instrument",
+   "article": "das",
+   "en": "instrument"
+  },
+  {
+   "de": "Röntgenbild",
+   "article": "das",
+   "en": "X-ray"
+  }
+ ]
+}
