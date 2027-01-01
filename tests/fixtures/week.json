@@ -1,0 +1,13 @@
+{"items":[
+{"id":"w-hallo","type":"word","de":"hallo","en":"hello","ar":"مرحبا","article":null,"plural":null,"note":""},
+{"id":"w-name","type":"word","de":"der Name","en":"name","ar":"الاسم","article":"der","plural":"die Namen","note":null},
+{"id":"w-zahn","type":"word","de":"der Zahn","en":"tooth","ar":"السن","article":"der","plural":"die Zähne","note":null},
+{"id":"s-name","type":"sentence","de":"Der Name ist Sam.","en":"The name is Sam.","ar":"","article":null,"plural":null,"note":null}],
+"days":[
+{"day":1,"title":"Hello","canDo":["I can greet someone"],
+"morning":[{"id":"d1m1","title":"Greetings","minutes":5,"exercises":[{"type":"teach","itemId":"w-hallo"},{"type":"teach","itemId":"w-name"},{"type":"choose","prompt":"hallo means","options":["hello","bye"],"answer":0,"itemId":"w-hallo","why":null},{"type":"arrange","de":"Ich heiße Sam.","en":"My name is Sam.","tiles":["Ich","heiße","Sam"],"alts":[]}]}],
+"evening":[{"id":"d1e1","title":"Speak","minutes":5,"exercises":[{"type":"explain","title":"Verbs","body":"The verb is second.","arBody":"الفعل ثانيا","examples":[{"de":"Ich bin Sam.","en":"I am Sam."}]},{"type":"listen","de":"Hallo!","options":["Hello!","Bye!"],"answer":0,"itemId":null},{"type":"dictation","de":"Ich heiße {name}.","en":"My name is {name}."},{"type":"type","prompt":"I am a student.","answers":["Ich bin Student."]},{"type":"speak","de":"Guten Morgen!","en":"Good morning!"}]}],
+"check":[{"type":"type","prompt":"tooth","answers":["der Zahn"],"itemId":"w-zahn"}],
+"scene":{"id":"s1","title":"Airport","lines":[{"speaker":"Officer","de":"Wie ist Ihr Name?","en":"What is your name?","ar":"ما اسمك؟"}],"question":{"prompt":"Answer","options":[{"text":"Ich heiße {name}.","en":"I am {name}.","reply":"Willkommen!"}]}},
+"roleplay":{"title":"Passport","goal":"Say your name","opening":"Guten Tag!","systemHint":"You are a border officer."}}],
+"sidequests":[{"id":"q1","kind":"dental","unlockDay":2,"title":"Teeth","steps":[{"id":"q1a","title":"Tooth","minutes":3,"exercises":[{"type":"teach","itemId":"w-zahn"}]}]}]}
